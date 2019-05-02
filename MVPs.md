@@ -22,13 +22,17 @@
 * Code Commit support
 * Generic git repo support?
 
-## Milestone 4 (v1.0.0)
+## Milestone 4 (v0.5.0)
+
+* Other language support (Python, C#)
+
+## Milestone 5 (v1.0.0)
 
 * Scaffold list now works
 * scaffold update now works
 * context written to output, if desired?
 * Template specific questions
 
-## Milestone 5 (v2.0.0)
+## Milestone 6 (v2.0.0)
 
 * Generators
