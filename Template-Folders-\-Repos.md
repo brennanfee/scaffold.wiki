@@ -11,13 +11,14 @@ Each template entry in inventory.yml points to a folder with files to be generat
 ## Inventory
 
 Sample:
-
+``` yaml
 Templates:
   -  Name: <descriptive name, short>
      Description:  <Longer description for the template>
      Folder: <path to template folder>
      IncludeShared:  <true or false>, default if missing true
    - Name: ... another template ...
+```
 
 ## Ideas
 
