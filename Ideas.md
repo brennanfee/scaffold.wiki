@@ -20,8 +20,10 @@ scaffold list  :  Lists the available templates
 scaffold update  :  If the config points to a git repo, re-pulls the repo
 
 scaffold config  :  Used to update the config items
+``` bash
     scaffold config template-path-type git
     scaffold config template-path https://github.com/some/repo.git
+```
 
 ## Prompts
 
