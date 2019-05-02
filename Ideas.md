@@ -92,6 +92,10 @@ Language support comes in the manner of the template being able to list dependen
 
 Even for NPM... should we support things like running "create react app" or using the vue-cli?  I'm not so sure that's a good idea.  But look into it.
 
+## Gitignore
+
+Perhaps allow the template to give a list of gitignore templates to initialize the gitignore file for the project.  The gitignore templates would be referenes to gitignore.io templates.  We would then use gitignore.cli during project paving to initialize the gitignore file (add a "custom" section at the end).
+
 ## Generator?
 
 Maybe a "scaffold run" command or a "scaffold add" command to add another file in.  Inside the template folder a _generators folder with sub-folders for different generators.  Inside each one a questions.yml and then files to be generated out?
