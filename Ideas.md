@@ -77,10 +77,10 @@ Should we allow a template to opt-in to have the context written out to a json o
 
 Maybe allow each template to add questions by including a questions.yml file within the template folder?  This file would not be generated to output.
 
-revealVersion
-presentationTitle
-presentationDescription
-revealTheme
+* revealVersion
+* presentationTitle
+* presentationDescription
+* revealTheme
 
 ## Generator?
 
