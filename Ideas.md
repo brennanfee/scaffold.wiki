@@ -81,3 +81,7 @@ revealVersion
 presentationTitle
 presentationDescription
 revealTheme
+
+## Generator?
+
+Maybe a "scaffold run" command or a "scaffold add" command to add another file in.  Inside the template folder a _generators folder with sub-folders for different generators.  Inside each one a questions.yml and then files to be generated out?
