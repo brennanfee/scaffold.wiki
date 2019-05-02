@@ -9,5 +9,11 @@ These are the NPM dependencies I'm considering:
 * Caporal.js  :  https://github.com/mattallty/Caporal.js  :  https://www.sitepoint.com/scaffolding-tool-caporal-js/
 * gitignore.cli  :  https://www.npmjs.com/package/gitignore.cli
 
+### Others to look at
+
+https://github.com/generate/generate  :  https://generate.github.io/generate/
+
+https://www.npmjs.com/package/generate-gitignore
+
 ## Dev Dependencies
 
