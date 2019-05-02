@@ -15,5 +15,9 @@ https://github.com/generate/generate  :  https://generate.github.io/generate/
 
 https://www.npmjs.com/package/generate-gitignore
 
+https://github.com/karan/joe
+
+<maybe write my own... I want one that will be able to update an existing one as well, it would edit using the comments that gitignore.io uses to fence sections, it would also support an ending "custom" section >
+
 ## Dev Dependencies
 
