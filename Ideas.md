@@ -14,8 +14,11 @@ If a git repo, we will pull the repo into ~/.config/scaffold/templates and manag
 ## Commands
 
 scaffold init <folder-name>  :  Initiates the project creation process, folder name is the destination folder
+
 scaffold list  :  Lists the available templates
+
 scaffold update  :  If the config points to a git repo, re-pulls the repo
+
 scaffold config  :  Used to update the config items
     scaffold config template-path-type git
     scaffold config template-path https://github.com/some/repo.git
@@ -25,13 +28,21 @@ scaffold config  :  Used to update the config items
 During execution we prompt for information from the user.  The questions asked are:
 
 Which template?  : multiple choice, from the list of templates read from the template repo
+
 Your Project name (repo name or folder name)   :  Defaults to the folder they passed on the init command.
+
 Project description:
+
 Is this project an NPM package?  :  ? Only asked if project outputs a package.json?
+
 ?Source repository  :  [Github, Bitbucket, GitLab, Code Commit] ? Pick one
+
 Author's Name :  <read from the repository if possible>
+
 Author's Email : <read form the repository if possible>
+
 Github username or organization : <if github>
+
 Which License do you want to use?  :  From a list, add "Proprietary\Closed Source" (instead of unlicensed which is ambigous)
 
 
