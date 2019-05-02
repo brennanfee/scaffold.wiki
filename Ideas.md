@@ -84,6 +84,14 @@ Maybe allow each template to add questions by including a questions.yml file wit
 * presentationDescription
 * revealTheme
 
+## Language Support
+
+Obviously, from the outset Node\NPM is supported.  Would like to be able to support Python and C# projects (.NET core 2+) as well.  Ruby?
+
+Language support comes in the manner of the template being able to list dependencies or other actions to be taken other than simply putting files in place.  For python, creating a virtualenv perhaps?  Doing a pip install?  For C# a nuget restore?  Explore each language and consider what needs to be done other than simply copying files in place.
+
+Even for NPM... should we support things like running "create react app" or using the vue-cli?  I'm not so sure that's a good idea.  But look into it.
+
 ## Generator?
 
 Maybe a "scaffold run" command or a "scaffold add" command to add another file in.  Inside the template folder a _generators folder with sub-folders for different generators.  Inside each one a questions.yml and then files to be generated out?
