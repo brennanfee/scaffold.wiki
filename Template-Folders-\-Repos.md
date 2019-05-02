@@ -22,15 +22,16 @@ Templates:
 
 ## Ideas
 
+### Source folders
+
 Could allow the template to refer to multiple source folders in order.  Files that conflict from previous folders would overwrite new folders.  Would make sharing files easier.  Maybe this woudl be how _shared works, no other special processing for it.  It's just a folder they add to their list?
 
-Tighter NPM support... the template could list the NPM packages to be pre-installed (both dev and "regular).  Could pin version but could also just list the name so that new projects always get the "latest" packages.  Ideal for things like prettier, eslint, etc.
+### NPM integration
 
-## Template Language
+Tighter NPM support... the template could list the NPM packages to be pre-installed (both dev and "regular").  Could pin version but could also just list the name so that new projects always get the "latest" packages.  Ideal for things like prettier, eslint, etc.
+
+## Template's Template Language
 
 Use Handlebars.
 
 Any file with .hbs extension will be processed through handlebars.  Of course, any file without that extension will merely be copied.  The data being passed is the "context", see the ideas wiki item for the context.
-
-
-  
